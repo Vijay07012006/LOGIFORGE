@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/License-Commercial-amber?style=for-the-badge)](./LICENSE)
 
 <p align="center">
-  A category-defining digital SaaS template marketplace, responsive hardware preview studio, and production starter ecosystem engineered specifically for global freight forwarders, maritime shipping lines, air cargo fleets, automated port terminals, and supply chain enterprises.
+  A portfolio-grade logistics website template platform, responsive preview studio, and downloadable starter ecosystem for exploring transportation and supply-chain interface designs.
 </p>
 
 [Live Marketplace](https://logiforge-hazel.vercel.app) • [System Architecture](./docs/ARCHITECTURE.md) • [Template Development](./docs/TEMPLATE_DEVELOPMENT.md) • [Security Policy](./docs/SECURITY.md) • [Audit Reports](./docs/reports/) • [License](./LICENSE)
@@ -21,16 +21,18 @@
 
 ---
 
+**Demo scope:** Logistics operations and analytics use simulated data; this is not a live freight system. The preview demonstrates frontend engineering and downloadable examples, not enterprise production certification. See [secret prevention](./docs/secret-prevention.md) for the new guardrails.
+
 ## 🌟 1. Overview & Vision
 
 **LOGIFORGE** replaces generic, uninspired web templates with purpose-built, high-performance web applications designed for the international logistics and transportation sector.
 
-Built with an ultra-premium dark luxury aesthetic, incandescent tandoori orange accents, and warm golden amber highlights, LOGIFORGE solves a fundamental agency and enterprise problem: **custom logistics portals take 8–16 weeks of ground-up engineering** to design tokens, wire stateful milestone trackers, and validate multi-device responsiveness. LogiForge cuts that timeline down to **1–2 weeks** with 10 production-tested, fully typed website architectures.
+Built with an ultra-premium dark luxury aesthetic, incandescent tandoori orange accents, and warm golden amber highlights, LOGIFORGE solves a fundamental agency and enterprise problem: building logistics interfaces requires substantial design, state-management, and responsive testing work. LOGIFORGE demonstrates 10 reusable typed template architectures. The estimator is illustrative, not a measured customer delivery-time guarantee.
 
-### What Makes LogiForge World-Class?
+### Portfolio features
 - **10 Flagship Logistics Architectures**: Covering Freight Forwarding, Heavy Fleet Telematics, Ocean AIS Maritime, Last-Mile Courier, Air Cargo Cockpit, Smart Automated Ports, 3PL Warehousing, ESG Supply Chain, AI Routing, and Autonomous Freight.
 - **High-Resolution Interactive Image Lightbox**: Full-screen, keyboard-navigable (`ArrowLeft`, `ArrowRight`, `Esc`) screenshot inspection with zoom capabilities across Operations Consoles, Live Analytics, and Mobile UI views.
-- **Interactive ROI & Velocity Calculator**: Dynamic sliders for client builds, team size, and hourly rate calculating exact dollar savings, engineering hours reclaimed, and time-to-market acceleration.
+- **Interactive ROI & Velocity Calculator**: Dynamic sliders for client builds, team size, and hourly rate illustrating estimated savings and delivery effort from supplied assumptions.
 - **Live Hardware Simulation Studio (`/demo/[slug]`)**: Test any template across Desktop (1440px), Tablet (768px with rotation), and Mobile (390px with camera notch & speaker grill) with persistent URL query state.
 - **Client Presentation Mode (`P` key)**: Fullscreen distraction-free presenter view hiding all developer controls and showing an ambient floating HUD for pitching enterprise logistics executives.
 - **One-Line CLI Scaffolding**: Instant setup via `npx logiforge init <slug>` or tabbed commands for `pnpm`, `npm`, `yarn`, and `bun`.
